@@ -8,3 +8,4 @@ DeepGEMM
 cuda-python.py
 .log.txt
 
+__pycache__/
