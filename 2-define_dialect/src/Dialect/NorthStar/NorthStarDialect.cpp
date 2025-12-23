@@ -11,20 +11,17 @@
 #undef FIX
 
 namespace mlir {
-namespace north_star {
+namespace northstar {
 void NorthStarDialect::initialize() {
-  llvm::outs() << "initialize NorthStar Dialect"
-               << "\n";
+    llvm::outs() << "initialize NorthStar Dialect" << "\n";
 }
 
 NorthStarDialect::~NorthStarDialect() {
-  llvm::outs() << "deconstruct NorthStar Dialect"
-               << "\n";
+    llvm::outs() << "deconstruct NorthStar Dialect" << "\n";
 }
 
 void NorthStarDialect::sayHello() {
-  llvm::outs() << "hello NorthStar Dialect"
-               << "\n";
+    llvm::outs() << "hello NorthStar Dialect" << "\n";
 }
-}  // namespace north_star
+}  // namespace northstar
 }  // namespace mlir

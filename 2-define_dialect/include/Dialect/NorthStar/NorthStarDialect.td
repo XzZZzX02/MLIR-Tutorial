@@ -7,10 +7,10 @@ def NorthStarDialect : Dialect {
     let name = "northstar";
     let summary = "NorthStar dialect";
     let description = "A sample dialect for the MLIR tutorial.";
-    let dependentDialects = ["::mlir::Tensor::TensorDialect"];
+    let dependentDialects = ["::mlir::tensor::TensorDialect"];
     // 用于生成标准的属性管理的代码【4-7】
     let discardableAttrs = (ins);
-    let cppNamespace = name;
+    let cppNamespace = "::mlir::northstar";
     // 额外的声明，类型为code
     let extraClassDeclaration = [{
         static void sayHello();

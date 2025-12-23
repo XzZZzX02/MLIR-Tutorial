@@ -1,1 +1,4 @@
 BasedOnStyle: Google
+
+# Use 4-space indentation on top of Google style.
+IndentWidth: 4
